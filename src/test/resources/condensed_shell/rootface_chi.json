@@ -1,0 +1,26 @@
+{
+  "realm": "ESSENCE_CONDENSATION",
+  "amount": 1600,
+  "mend_per_second": 13,
+  "open_seconds": 12,
+  "regrow": {
+    "fed": 0.5,
+    "unfed": 0.15
+  },
+  "wear_by_realm": {
+    "WANDERING_QI": 0.05,
+    "TRUE_QI": 0.05,
+    "ESSENCE_TRANSFORMATION": 0.35,
+    "ESSENCE_CONDENSATION": 1.0
+  },
+  "weak": {
+    "boxes": [
+      "head/eye"
+    ],
+    "during": [
+      "gape"
+    ],
+    "multiplier": 2.5
+  },
+  "look": "rootface_chi"
+}

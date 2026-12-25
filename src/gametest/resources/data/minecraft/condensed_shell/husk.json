@@ -1,0 +1,10 @@
+{
+  "realm": "ESSENCE_CONDENSATION",
+  "amount": 100,
+  "mend_per_second": 0,
+  "open_seconds": 1,
+  "regrow": {"fed": 0.5, "unfed": 0.2},
+  "wear_by_realm": {"WANDERING_QI": 0.1, "TRUE_QI": 0.2, "ESSENCE_TRANSFORMATION": 0.4, "ESSENCE_CONDENSATION": 1},
+  "weak": {"boxes": ["test_spot"], "during": ["test_move"], "multiplier": 2.5},
+  "look": "test"
+}

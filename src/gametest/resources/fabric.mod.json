@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "id": "meridian_condensed_shell_gametest",
+  "version": "1.0.0",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["dev.kizuna.meridian.condensedshell.TestBearers"],
+    "fabric-gametest": ["dev.kizuna.meridian.condensedshell.ShellGameTest"]
+  },
+  "depends": {
+    "meridian_condensed_shell": "*"
+  }
+}

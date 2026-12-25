@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "id": "meridian_condensed_shell",
+  "version": "${version}",
+  "name": "经脉 - 凝甲",
+  "contact": {
+    "homepage": "https://github.com/Kizunad/Kizuna-Meridian-Condensed-Shell-Addon",
+    "sources": "https://github.com/Kizunad/Kizuna-Meridian-Condensed-Shell-Addon",
+    "issues": "https://github.com/Kizunad/Kizuna-Meridian-Condensed-Shell-Addon/issues"
+  },
+  "description": "A shell of condensed essence worn by fourth-realm bodies.\n凝甲：第四境的真元凝成贴身的实甲，甲碎了才伤得到身子。",
+  "authors": [
+    "Kizunad"
+  ],
+  "license": "PolyForm-Noncommercial-1.0.0",
+  "icon": "assets/meridian_condensed_shell/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "dev.kizuna.meridian.condensedshell.CondensedShellMod"
+    ]
+  },
+  "depends": {
+    "java": ">=25",
+    "minecraft": "26.2",
+    "fabricloader": ">=0.20.1",
+    "fabric-api": "*",
+    "meridian_framework": "*",
+    "meridian_vanilla_damage": "*"
+  }
+}

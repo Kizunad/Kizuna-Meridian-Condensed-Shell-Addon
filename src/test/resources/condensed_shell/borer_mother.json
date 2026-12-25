@@ -1,0 +1,26 @@
+{
+  "realm": "ESSENCE_CONDENSATION",
+  "amount": 1500,
+  "mend_per_second": 10,
+  "open_seconds": 10,
+  "regrow": {
+    "fed": 0.5,
+    "unfed": 0.15
+  },
+  "wear_by_realm": {
+    "WANDERING_QI": 0.05,
+    "TRUE_QI": 0.05,
+    "ESSENCE_TRANSFORMATION": 0.35,
+    "ESSENCE_CONDENSATION": 1.0
+  },
+  "weak": {
+    "boxes": [
+      "rump/amber_belly"
+    ],
+    "during": [
+      "resin_spray"
+    ],
+    "multiplier": 2.5
+  },
+  "look": "borer_mother"
+}

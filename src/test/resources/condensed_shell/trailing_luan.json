@@ -1,0 +1,26 @@
+{
+  "realm": "ESSENCE_CONDENSATION",
+  "amount": 1450,
+  "mend_per_second": 11,
+  "open_seconds": 9,
+  "regrow": {
+    "fed": 0.5,
+    "unfed": 0.15
+  },
+  "wear_by_realm": {
+    "WANDERING_QI": 0.05,
+    "TRUE_QI": 0.05,
+    "ESSENCE_TRANSFORMATION": 0.35,
+    "ESSENCE_CONDENSATION": 1.0
+  },
+  "weak": {
+    "boxes": [
+      "neck/front"
+    ],
+    "during": [
+      "neck_whip"
+    ],
+    "multiplier": 2.5
+  },
+  "look": "trailing_luan"
+}
